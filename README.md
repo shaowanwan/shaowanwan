@@ -1,7 +1,7 @@
 # Shaowan Liang
 
-MSc Computer Science student at Leiden University, working on LLMs, retrieval-augmented generation and information
-retrieval.
+Former machine learning engineer in industry, now based in the Netherlands. MSc Computer Science from Leiden
+University. Working on LLMs, retrieval-augmented generation and information retrieval.
 
 **Projects**
 - [attn-rerank-lora](https://github.com/shaowanwan/attn-rerank-lora): reranking retrieved passages with a few key attention heads of an LLM, located with weak supervision and fine-tuned with LoRA at 0.8M parameters
